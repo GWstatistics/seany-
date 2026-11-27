@@ -1,0 +1,6 @@
+{
+  "name": "Sean — 3D Online Obby",
+  "description": "100-world 3D online obstacle course game with real-time multiplayer, trophies, speed upgrades, and level progression.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
